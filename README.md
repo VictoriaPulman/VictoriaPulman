@@ -44,7 +44,7 @@
 💬 **Ask me about:**
 * How to automate routine environment setup using the terminal and simple scripts (check out my [terminal setup cheat-sheet](https://github.com/VictoriaPulman/my-python-template))
 * How to bypass Excel/Power Query UI limitations with custom M-code workarounds (check out my [Power Query hack cheat-sheet](https://github.com/VictoriaPulman/power-query-manual-input-hack))
-* ⚡ **Fun fact:** My chief and most experienced QA engineer is a 12-year-old Yorkshire Terrier named Bonita. She quality-checks every single line of code! (check out my [Bonita game](https://github.com/VictoriaPulman/bonita-game#Bonita:-Clean-Sweep))
+* ⚡ **Fun fact:** My chief and most experienced QA engineer is a 12-year-old Yorkshire Terrier named Bonita. She quality-checks every single line of code! (check out my [Bonita game](https://github.com/VictoriaPulman/bonita-game#-Bonita:-Clean-Sweep))
 
 ---
 
