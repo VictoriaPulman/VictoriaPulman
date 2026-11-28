@@ -44,7 +44,7 @@
 💬 **Ask me about:**
 * How to automate routine environment setup using the terminal and simple scripts (check out my [terminal setup cheat-sheet](https://github.com/VictoriaPulman/my-python-template))
 * How to bypass Excel/Power Query UI limitations with custom M-code workarounds (check out my [Power Query hack cheat-sheet](https://github.com/VictoriaPulman/power-query-manual-input-hack))
-* ⚡ **Fun fact:** My chief and most experienced QA engineer is a 12-year-old Yorkshire Terrier named Bonita. She quality-checks every single line of code! (check out my [Bonita game](https://github.com/VictoriaPulman/bonita-game#-Bonita:-Clean-Sweep))
+* ⚡ **Fun fact:** My chief and most experienced QA engineer is a 12-year-old Yorkshire Terrier named Bonita. She quality-checks every single line of code! (check out my [Bonita game](https://github.com/VictoriaPulman/bonita-game#readme))
 
 ---
 
@@ -100,7 +100,7 @@
 * 💬 **Спросите меня о том:**
 * Как автоматизировать рутинную настройку окружения через терминал и простые скрипты (загляните в мою [шпаргалку по настройке терминала](https://github.com/VictoriaPulman/my-python-template))
 * Как обходить ограничения интерфейса Excel/Power Query с помощью решений на языке M (загляните в мой [лайфхак по Power Query](https://github.com/VictoriaPulman/power-query-manual-input-hack))
-* ⚡ **Fun fact:** Мой главный и самый опытный QA-инженер — 12-летний йорк по имени Бонита. Контролирует качество каждой строчки кода! (загляните в мою [Игру про Бониту](https://github.com/VictoriaPulman/bonita-game#Bonita:-Clean-Sweep))
+* ⚡ **Fun fact:** Мой главный и самый опытный QA-инженер — 12-летний йорк по имени Бонита. Контролирует качество каждой строчки кода! (загляните в мою [Игру про Бониту](https://github.com/VictoriaPulman/bonita-game#readme))
 
 ---
 
